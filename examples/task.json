@@ -1,0 +1,8 @@
+{
+  "id": "DEMO-001",
+  "kind": "normalize_demo_items",
+  "request": "Normalize and deduplicate the sample labels.",
+  "acceptance": [
+    "three unique synthetic items, sorted"
+  ]
+}
